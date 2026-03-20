@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Cal State Termite & Pest Control | Expert Exterminators in Selma, CA</title>
+  <!-- Google Fonts + Font Awesome + Swiper JS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #1a2a32;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --primary-dark: #0f2c1f;
+      --primary: #1c4d2d;
+      --primary-light: #2b6e3c;
+      --accent-gold: #c5a028;
+      --accent-gold-dark: #a07e1a;
+      --warm-gray: #f5f2ed;
+      --white: #ffffff;
+      --shadow-sm: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+      --shadow-md: 0 20px 25px -12px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 25px 40px -12px rgba(0, 0, 0, 0.15);
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #e9e6e0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--primary);
+      border-radius: 10px;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      font-size: 2.8rem;
+      font-weight: 700;
+      font-family: 'Playfair Display', serif;
+      color: var(--primary-dark);
+      margin-bottom: 1rem;
+      letter-spacing: -0.01em;
+    }
+
+    .section-subtitle {
+      font-size: 1.125rem;
+      color: #5a6e66;
+      max-width: 700px;
+      margin-bottom: 3rem;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--primary);
+      color: white;
+      font-weight: 600;
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      letter-spacing: 0.3px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .btn-gold {
+      background-color: var(--accent-gold);
+      color: #1e2a22;
+    }
+
+    .btn-gold:hover {
+      background-color: var(--accent-gold-dark);
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Navigation */
+    .navbar {
+      background-color: var(--white);
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 32px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .logo h1 {
+      font-size: 1.7rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--primary-dark);
+    }
+    .logo span {
+      color: var(--accent-gold);
+      font-weight: 700;
+    }
+    .logo p {
+      font-size: 0.75rem;
+      color: #6b7a72;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #2c3e2f;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      color: var(--accent-gold);
+    }
+    .menu-icon {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, #f8f6f0 0%, #eef3ec 100%);
+      overflow: hidden;
+    }
+    .hero-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 3rem;
+      padding: 50px 0 70px;
+    }
+    .hero-content {
+      flex: 1.1;
+    }
+    .hero-badge {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: white;
+      margin-bottom: 1.5rem;
+      letter-spacing: 0.5px;
+      box-shadow: 0 2px 8px rgba(28,77,45,0.3);
+    }
+    .hero-content h1 {
+      font-size: 3.8rem;
+      font-weight: 800;
+      line-height: 1.2;
+      font-family: 'Playfair Display', serif;
+      color: var(--primary-dark);
+      margin-bottom: 1.2rem;
+    }
+    .hero-desc {
+      font-size: 1.2rem;
+      line-height: 1.5;
+      color: #3a5a4a;
+      margin-bottom: 1.8rem;
+      max-width: 90%;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 2rem;
+      margin: 1.5rem 0;
+      flex-wrap: wrap;
+    }
+    .stat {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,0.7);
+      padding: 8px 18px;
+      border-radius: 50px;
+      backdrop-filter: blur(4px);
+    }
+    .stat i {
+      font-size: 1.4rem;
+      color: var(--accent-gold);
+    }
+    .action-buttons {
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+    .hero-slider-container {
+      flex: 1;
+      min-width: 320px;
+    }
+    .hero-slider-wrapper {
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .hero-slide {
+      position: relative;
+      min-height: 420px;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-slide::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(15,44,31,0.6) 0%, rgba(28,77,45,0.4) 100%);
+      z-index: 1;
+    }
+    .slide-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: white;
+      max-width: 80%;
+      padding: 2rem;
+    }
+    .slide-content h3 {
+      font-size: 2rem;
+      font-weight: 800;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 0.8rem;
+      text-shadow: 2px 2px 12px rgba(0,0,0,0.4);
+    }
+    .swiper-button-next, .swiper-button-prev {
+      color: white;
+      background: rgba(0,0,0,0.4);
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+    }
+    .swiper-pagination-bullet-active {
+      background: var(--accent-gold) !important;
+    }
+
+    /* Booking Modal Styles */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+      z-index: 2000;
+      justify-content: center;
+      align-items: center;
+      backdrop-filter: blur(5px);
+    }
+    .modal-content {
+      background: white;
+      max-width: 550px;
+      width: 90%;
+      border-radius: 32px;
+      padding: 2rem;
+      position: relative;
+      animation: modalSlideIn 0.3s ease;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    @keyframes modalSlideIn {
+      from { transform: translateY(-30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 25px;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: #999;
+      transition: 0.2s;
+    }
+    .modal-close:hover { color: var(--primary); }
+    .modal h3 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+      color: var(--primary-dark);
+    }
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid #ddd;
+      border-radius: 28px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: var(--accent-gold);
+      box-shadow: 0 0 0 3px rgba(197,160,40,0.1);
+    }
+    .submit-btn {
+      width: 100%;
+      justify-content: center;
+    }
+    .success-message, .error-message {
+      padding: 12px;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+      display: none;
+      text-align: center;
+    }
+    .success-message {
+      background: #d4edda;
+      color: #155724;
+    }
+    .error-message {
+      background: #f8d7da;
+      color: #721c24;
+    }
+    .loading-spinner {
+      display: none;
+      width: 20px;
+      height: 20px;
+      border: 2px solid white;
+      border-top-color: transparent;
+      border-radius: 50%;
+      animation: spin 0.6s linear infinite;
+      margin-left: 8px;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: 28px;
+      padding: 2rem 1.5rem;
+      transition: all 0.3s ease;
+      border: 1px solid #ebe5db;
+      text-align: center;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--accent-gold);
+      box-shadow: var(--shadow-md);
+    }
+    .service-icon {
+      font-size: 2.8rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    /* Termite Facts */
+    .termite-facts {
+      background: var(--warm-gray);
+      border-radius: 48px;
+      padding: 2rem;
+      margin: 2rem 0;
+    }
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .fact-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: white;
+      padding: 1rem;
+      border-radius: 28px;
+    }
+    .fact-icon {
+      font-size: 2rem;
+      color: var(--accent-gold);
+    }
+
+    /* Reviews */
+    .reviews-section {
+      background-color: var(--warm-gray);
+    }
+    .swiper {
+      width: 100%;
+      padding: 20px 0 40px;
+    }
+    .review-card {
+      background: white;
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      margin: 10px;
+    }
+    .review-stars {
+      color: var(--accent-gold);
+      margin-bottom: 1rem;
+      font-size: 1.2rem;
+    }
+    .review-text {
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #2f3e38;
+      margin: 1rem 0;
+      font-style: italic;
+    }
+    .review-author {
+      font-weight: 700;
+      margin-top: 1rem;
+    }
+
+    /* Contact + Map */
+    .contact-map-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+    .contact-details {
+      flex: 1;
+      background: var(--primary-dark);
+      border-radius: 32px;
+      padding: 2rem;
+      color: white;
+    }
+    .contact-details h3 {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: var(--accent-gold);
+    }
+    .contact-details p {
+      margin: 18px 0;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .map-container {
+      flex: 1.2;
+      border-radius: 32px;
+      overflow: hidden;
+      min-height: 320px;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .cta-banner {
+      background: linear-gradient(95deg, #1c4d2d 0%, #0f2c1f 100%);
+      border-radius: 48px;
+      padding: 3rem 2rem;
+      text-align: center;
+      margin-top: 2rem;
+    }
+    .floating-phone {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: var(--accent-gold);
+      border-radius: 60px;
+      padding: 14px 24px;
+      color: #1e2a22;
+      font-weight: bold;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .floating-phone:hover {
+      transform: scale(1.05);
+      background: #b88d1a;
+    }
+    .footer {
+      background: #0f241b;
+      color: #cfdfd7;
+      padding: 48px 0 24px;
+    }
+    .footer a {
+      color: #e2c285;
+      text-decoration: none;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 2rem;
+        gap: 1.2rem;
+      }
+      .nav-links.active { display: flex; }
+      .menu-icon { display: block; }
+      .hero-content h1 { font-size: 2.5rem; }
+      .hero-wrapper { flex-direction: column; }
+      .section-title { font-size: 2.2rem; }
+      .hero-slide { min-height: 300px; }
+    }
+  </style>
+</head>
+<body>
+
+<a href="tel:+15598969320" class="floating-phone">
+  <i class="fas fa-phone-alt"></i> Call Now: (559) 896-9320
+</a>
+
+<!-- Booking Modal with FormSubmit.co Integration -->
+<div id="bookingModal" class="modal">
+  <div class="modal-content">
+    <span class="modal-close" id="closeModal">&times;</span>
+    <h3><i class="fas fa-calendar-check"></i> Schedule Appointment</h3>
+    <p style="margin-bottom: 1rem; color: #666;">Free estimate • Same-day available</p>
+    <div id="formSuccessMessage" class="success-message">
+      <i class="fas fa-check-circle"></i> Appointment request sent! We'll contact you shortly.
+    </div>
+    <div id="formErrorMessage" class="error-message">
+      <i class="fas fa-exclamation-circle"></i> Something went wrong. Please try again or call us.
+    </div>
+    
+    <!-- FormSubmit.co Form - Replace YOUR_EMAIL_HERE with your actual email -->
+    <form id="appointmentForm" action="https://formsubmit.co/coderhub242@gmail.com" method="POST">
+      <!-- FormSubmit.co configuration -->
+      <input type="hidden" name="_subject" value="📅 New Appointment Request - Cal State Termite">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://calstatetermite.com/thankyou">
+      
+      <!-- Redirect to success message within modal (custom handling) -->
+      <input type="hidden" name="_onload" value="hideModalAndShowSuccess">
+      
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Full Name *" required>
+      </div>
+      <div class="form-group">
+        <input type="tel" name="phone" placeholder="Phone Number *" required>
+      </div>
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Email Address">
+      </div>
+      <div class="form-group">
+        <select name="service" required>
+          <option value="">Select Service *</option>
+          <option value="Termite Inspection (Free)">🔍 Termite Inspection (Free)</option>
+          <option value="Termite Treatment">🐜 Termite Treatment</option>
+          <option value="General Pest Control">🕷️ General Pest Control</option>
+          <option value="Rodent Removal">🐀 Rodent Removal</option>
+          <option value="Bed Bug Treatment">🛏️ Bed Bug Treatment</option>
+          <option value="Emergency Service">🚨 Emergency Service</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <input type="date" name="preferred_date" placeholder="Preferred Date">
+      </div>
+      <div class="form-group">
+        <input type="text" name="preferred_time" placeholder="Preferred Time (e.g., Morning, 10:00 AM)">
+      </div>
+      <div class="form-group">
+        <textarea name="address_details" rows="2" placeholder="Address & Additional Details"></textarea>
+      </div>
+      <button type="submit" class="btn btn-gold submit-btn" id="submitBtn">
+        <i class="fas fa-paper-plane"></i> Send Appointment Request
+        <span class="loading-spinner" id="loadingSpinner"></span>
+      </button>
+    </form>
+    <p style="font-size: 0.75rem; margin-top: 1rem; text-align: center; color: #888;">
+      <i class="fas fa-lock"></i> Your information is secure. We'll respond within 30 minutes.
+    </p>
+  </div>
+</div>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <h1>CAL STATE <span>TERMITE</span></h1>
+      <p>Pest Control • Exterminators</p>
+    </div>
+    <div class="menu-icon" id="menuIcon"><i class="fas fa-bars"></i></div>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+15598969320" class="btn" style="padding: 8px 20px;">Emergency</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-wrapper">
+      <div class="hero-content">
+        <div class="hero-badge"><i class="fas fa-shield-alt"></i> #1 Termite & Pest Experts in Central Valley</div>
+        <h1>Protect Your Home From <span style="color: var(--accent-gold);">Termites & Pests</span> Today</h1>
+        <p class="hero-desc">Same-day inspections, eco-friendly treatments, and guaranteed results. Serving Selma and surrounding areas with over 25 years of experience.</p>
+        <div class="hero-stats">
+          <div class="stat"><i class="fas fa-star"></i> <strong>4.9 ★</strong> 150+ Reviews</div>
+          <div class="stat"><i class="fas fa-trophy"></i> <strong>Licensed & Insured</strong></div>
+          <div class="stat"><i class="fas fa-clock"></i> <strong>24/7 Emergency</strong></div>
+        </div>
+        <div class="action-buttons">
+          <button class="btn btn-gold" id="bookAppointmentBtn"><i class="fas fa-calendar-plus"></i> Book Appointment</button>
+          <a href="tel:+15598969320" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Call (559) 896-9320</a>
+        </div>
+      </div>
+      <div class="hero-slider-container">
+        <div class="hero-slider-wrapper">
+          <div class="swiper heroSwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1612489682368-9e6e5fad3a43?w=800&auto=format');">
+                <div class="slide-content"><h3>Termite Infestation?</h3><p>Advanced detection & elimination — protect your biggest investment.</p></div>
+              </div>
+              <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1586444248902-2f2a6a13cd5f?w=800&auto=format');">
+                <div class="slide-content"><h3>Eco-Friendly Solutions</h3><p>Safe for families, pets, and the environment.</p></div>
+              </div>
+              <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1575995872537-3793d29d972c?w=800&auto=format');">
+                <div class="slide-content"><h3>24/7 Emergency Response</h3><p>Rodents, wasps, bed bugs — we're here when you need us.</p></div>
+              </div>
+              <div class="swiper-slide hero-slide" style="background-image: url('https://images.unsplash.com/photo-1583532338965-1b1d855d5cbe?w=800&auto=format');">
+                <div class="slide-content"><h3>Free Termite Inspections</h3><p>Schedule yours today and gain peace of mind.</p></div>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="section" id="services">
+  <div class="container">
+    <div style="text-align: center;">
+      <span class="hero-badge" style="background: var(--accent-gold); color: #1e2a22;">Premium Pest Solutions</span>
+      <h2 class="section-title">Complete Termite & Pest Elimination</h2>
+      <p class="section-subtitle">Targeted treatments for subterranean termites, drywood termites, ants, rodents, and more.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon"><i class="fas fa-home"></i></div><h3>Termite Control</h3><p>Sentricon® systems, liquid barriers, and fumigation. Free inspections & warranties.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-bed"></i></div><h3>Bed Bug Extermination</h3><p>Heat treatment & eco-friendly removal. Same-day available.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-rat"></i></div><h3>Rodent & Wildlife</h3><p>Humane trapping, exclusion, and sanitation. Permanent solutions.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-spider"></i></div><h3>General Pest Control</h3><p>Spiders, ants, roaches, wasps — quarterly protection plans.</p></div>
+    </div>
+    
+    <div class="termite-facts">
+      <h3 style="font-size: 1.8rem; font-family: 'Playfair Display'; color: var(--primary-dark);"><i class="fas fa-info-circle"></i> Termite Facts You Should Know</h3>
+      <div class="facts-grid">
+        <div class="fact-item"><div class="fact-icon"><i class="fas fa-dna"></i></div><div><strong>Silent Destroyers</strong><br>Termites cause over $5 billion in property damage annually in the US.</div></div>
+        <div class="fact-item"><div class="fact-icon"><i class="fas fa-tree"></i></div><div><strong>Subterranean Threat</strong><br>California's most common termite species can build mud tubes up to 200 feet.</div></div>
+        <div class="fact-item"><div class="fact-icon"><i class="fas fa-clock"></i></div><div><strong>Fast Reproduction</strong><br>A single queen can lay up to 30,000 eggs per year.</div></div>
+        <div class="fact-item"><div class="fact-icon"><i class="fas fa-hand-sparkles"></i></div><div><strong>Early Detection</strong><br>Annual professional inspections reduce repair costs by 90%.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews Section -->
+<section class="reviews-section section" id="reviews">
+  <div class="container">
+    <div style="text-align: center;">
+      <h2 class="section-title">Trusted by Homeowners</h2>
+      <p class="section-subtitle">Real experiences from our termite & pest control clients — rated 4.9 overall.</p>
+    </div>
+    <div class="swiper reviewsSwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><div class="review-card"><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">“They found termites behind my walls that other companies missed! Professional treatment and great follow-up.”</p><p class="review-author">— Robert M., Selma</p></div></div>
+        <div class="swiper-slide"><div class="review-card"><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">“Cal State Termite saved my deck from severe termite damage. Explained everything, affordable solutions.”</p><p class="review-author">— Patricia K., Kingsburg</p></div></div>
+        <div class="swiper-slide"><div class="review-card"><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">“Excellent rodent removal service. They sealed all entry points. No more scratching sounds!”</p><p class="review-author">— James L., Fresno</p></div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact + Map Section -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-map-section" id="map">
+      <div class="contact-details">
+        <h3><i class="fas fa-map-pin"></i> Get In Touch</h3>
+        <p><i class="fas fa-location-dot"></i> 2240 Whitson St, Selma, CA 93662, United States</p>
+        <p><i class="fas fa-phone"></i> <a href="tel:+15598969320" style="color:#f0cf7a;">+1 (559) 896-9320</a></p>
+        <p><i class="far fa-envelope"></i> termitecontrol@calstatetermite.com</p>
+        <p><i class="far fa-calendar-alt"></i> Mon–Fri: 8:30 AM – 5:30 PM<br>Saturday: 9:00 AM – 2:00 PM<br>Sunday: Closed (Emergency only)</p>
+        <div style="margin-top: 20px;">
+          <button id="bookAppointmentBtn2" class="btn btn-gold" style="background:#e0b354; color:#1f2c1b;"><i class="fas fa-calendar-check"></i> Schedule Free Estimate</button>
+        </div>
+      </div>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3196.248171180363!2d-119.61348368436687!3d36.57464947994627!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80945f2b5a9f7e6b%3A0x7b6efaa3f8e5a29!2s2240%20Whitson%20St%2C%20Selma%2C%20CA%2093662!5e0!3m2!1sen!2sus!4v1679520000000!5m2!1sen!2sus" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+    <div class="cta-banner">
+      <h3 style="color: white; font-size: 2rem; font-weight: 700;">Don't Let Termites Destroy Your Home</h3>
+      <p style="color: #ddece4; margin: 12px 0;">Schedule your FREE termite inspection today. Same-day appointments available.</p>
+      <button id="bookAppointmentBtn3" class="btn btn-gold" style="background: #f5cd6d; color:#1f3a2b;"><i class="fas fa-calendar-alt"></i> Book Free Inspection</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem;">
+      <div><h3 style="color: #e2c285;">Cal State Termite & Pest Control</h3><p>Licensed • Bonded • Insured | CA Lic. #PR98432</p><p>Trusted termite & pest protection since 1998.</p></div>
+      <div><h4>Quick Links</h4><p><a href="#services">Termite Services</a> | <a href="#reviews">Reviews</a> | <a href="#contact">Contact</a></p><p><i class="fas fa-phone-alt"></i> <a href="tel:+15598969320">(559) 896-9320</a></p></div>
+      <div><h4>Service Areas</h4><p>Selma, Kingsburg, Fresno, Visalia, Hanford, Central Valley.</p></div>
+    </div>
+    <hr style="margin: 32px 0 20px; border-color: #2d5440;">
+    <p style="text-align: center;">© 2025 Cal State Termite & Pest Control — Expert termite & pest protection</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  // Mobile menu
+  const menuIcon = document.getElementById('menuIcon');
+  const navLinks = document.getElementById('navLinks');
+  menuIcon?.addEventListener('click', () => navLinks.classList.toggle('active'));
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => navLinks.classList.remove('active'));
+  });
+
+  // Hero Swiper
+  new Swiper('.heroSwiper', {
+    loop: true, autoplay: { delay: 5000, disableOnInteraction: false },
+    pagination: { el: '.swiper-pagination', clickable: true },
+    navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' }
+  });
+
+  // Reviews Swiper
+  new Swiper('.reviewsSwiper', {
+    loop: true, autoplay: { delay: 5000, pauseOnMouseEnter: true },
+    slidesPerView: 1, spaceBetween: 24,
+    pagination: { el: '.swiper-pagination', clickable: true },
+    navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+    breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }
+  });
+
+  // Modal Logic with FormSubmit.co
+  const modal = document.getElementById('bookingModal');
+  const openBtns = document.querySelectorAll('#bookAppointmentBtn, #bookAppointmentBtn2, #bookAppointmentBtn3');
+  const closeModal = document.getElementById('closeModal');
+  const successMsg = document.getElementById('formSuccessMessage');
+  const errorMsg = document.getElementById('formErrorMessage');
+  const appointmentForm = document.getElementById('appointmentForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const loadingSpinner = document.getElementById('loadingSpinner');
+  
+  openBtns.forEach(btn => {
+    btn.addEventListener('click', () => { 
+      modal.style.display = 'flex';
+      successMsg.style.display = 'none';
+      errorMsg.style.display = 'none';
+    });
+  });
+  closeModal.addEventListener('click', () => { modal.style.display = 'none'; });
+  window.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
+  
+  // Handle form submission with loading state
+  appointmentForm.addEventListener('submit', function(e) {
+    // Show loading spinner
+    submitBtn.disabled = true;
+    loadingSpinner.style.display = 'inline-block';
+    submitBtn.style.opacity = '0.7';
+    
+    // Let the form submit normally to FormSubmit.co
+    // The success/error will be handled by the redirect or onload
+    
+    // Reset after 3 seconds (fallback)
+    setTimeout(() => {
+      submitBtn.disabled = false;
+      loadingSpinner.style.display = 'none';
+      submitBtn.style.opacity = '1';
+    }, 5000);
+  });
+  
+  // Check for URL parameters after redirect (for success message)
+  if (window.location.search.includes('success=true')) {
+    successMsg.style.display = 'block';
+    setTimeout(() => {
+      successMsg.style.display = 'none';
+    }, 5000);
+  }
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if(targetId === "#" || targetId === "") return;
+      const targetElem = document.querySelector(targetId);
+      if(targetElem) {
+        e.preventDefault();
+        targetElem.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+
+<!-- IMPORTANT: Setup Instructions -->
+<div style="display: none;">
+  <!-- 
+    ⚠️ IMPORTANT: To make the form work with FormSubmit.co:
+    
+    1. Go to https://formsubmit.co
+    2. Sign up (free)
+    3. Get your email endpoint: https://formsubmit.co/YOUR_EMAIL_HERE
+    4. Replace "YOUR_EMAIL_HERE" in the form action attribute with your actual email
+       Example: action="https://formsubmit.co/yourbusiness@email.com"
+    
+    5. First submission will trigger a confirmation email - click the link to activate
+    
+    That's it! All appointment requests will be sent directly to your email inbox.
+  -->
+</div>
+</body>
+</html>
